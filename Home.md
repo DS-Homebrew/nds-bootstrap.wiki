@@ -1,3 +1,6 @@
 Welcome to the nds-bootstrap wiki!
 
-Working on a compatibility list, see here for now: https://docs.google.com/spreadsheets/d/1M7MxYQzVhb4604esdvo57a7crSvbGzFIdotLW0bm0Co/edit#gid=0 -shutterbug2000
+nds-bootstrap is the backend for both TWLoader and SRLoader.
+nds-bootstrap can load DS ROMs from the SD card.
+
+Please check the compatibility list.
