@@ -1,0 +1,1 @@
+To see what games work and don't work, see here: https://docs.google.com/spreadsheets/d/1M7MxYQzVhb4604esdvo57a7crSvbGzFIdotLW0bm0Co/edit#gid=0
